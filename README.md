@@ -78,7 +78,9 @@ Frontend App: `http://localhost:5173`
 
 ---
 
-## 60-Second Judge Demo Flow
+## 60-Second Demo Flow
+FOR BETTER INFO ABOUT THIS REFER THIS VIDEO: https://youtu.be/mhImbshaSgQ
+
 1. On the Login screen, click **"Seed & Login as Founder (Admin)"** to instantly load the realistic **FinPulse AI** startup workspace and seed its Hindsight Cloud memory bank.
 2. Open **Adaptive Build Mentor** and ask: *"How should we design our payment webhook handler?"*
    - First toggle **Hindsight Memory OFF (Stateless)** → Generic textbook answer.
