@@ -1,6 +1,6 @@
 # FounderForge AI — Multi-Tenant Agentic Technical Co-Founder & Build Mentor
 
-> **Built for HackWithHyderabad 4.0 (Microsoft Hyderabad) — Powered by Hindsight Cloud Memory & Groq**
+> **Powered by Hindsight Cloud Memory & Groq**
 
 ## The Problem
 Early-stage startup founders and lean teams (2–5 people) face a critical bottleneck:
