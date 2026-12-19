@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+}
+
+.font-editorial {
+  font-family: 'Newsreader', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+/* Soft custom scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.16); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.28); }
+
+/* Refined Markdown Typography (No heavy bolds) */
+.markdown-body h1 { @apply font-editorial text-2xl text-slate-100 mt-5 mb-2.5 font-normal; }
+.markdown-body h2 { @apply font-editorial text-xl text-indigo-200 mt-4 mb-2 font-normal; }
+.markdown-body h3 { @apply text-sm uppercase tracking-[0.12em] text-emerald-300/90 mt-4 mb-1.5 font-medium; }
+.markdown-body p { @apply text-[13.5px] leading-relaxed text-slate-300 mb-3 font-normal; }
+.markdown-body ul { @apply list-disc pl-5 mb-3 space-y-1.5 text-[13.5px] text-slate-300; }
+.markdown-body ol { @apply list-decimal pl-5 mb-3 space-y-1.5 text-[13.5px] text-slate-300; }
+.markdown-body strong { @apply font-medium text-slate-100; }
+.markdown-body blockquote { @apply border-l border-indigo-400/50 pl-4 py-1.5 my-3 bg-indigo-950/25 text-indigo-200/90 rounded-r-xl text-[13px] italic; }
+.markdown-body code { @apply bg-slate-800/80 text-indigo-200 px-1.5 py-0.5 rounded-md text-xs font-mono; }
+.markdown-body pre { @apply bg-slate-950/90 border border-slate-800/80 rounded-2xl p-4 my-3.5 overflow-x-auto; }
+.markdown-body pre code { @apply bg-transparent p-0 text-slate-200 text-xs leading-relaxed; }
+.markdown-body table { @apply w-full text-left border-collapse my-4 text-xs rounded-xl overflow-hidden; }
+.markdown-body th { @apply bg-slate-900/90 text-slate-300 font-medium p-2.5 border-b border-slate-800; }
+.markdown-body td { @apply p-2.5 border-b border-slate-800/60 text-slate-400; }
